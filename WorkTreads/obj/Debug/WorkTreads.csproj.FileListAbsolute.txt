@@ -1,0 +1,7 @@
+C:\Users\Георгий\source\repos\WorkTreads\WorkTreads\bin\Debug\WorkTreads.exe.config
+C:\Users\Георгий\source\repos\WorkTreads\WorkTreads\bin\Debug\WorkTreads.exe
+C:\Users\Георгий\source\repos\WorkTreads\WorkTreads\bin\Debug\WorkTreads.pdb
+C:\Users\Георгий\source\repos\WorkTreads\WorkTreads\obj\Debug\WorkTreads.csproj.AssemblyReference.cache
+C:\Users\Георгий\source\repos\WorkTreads\WorkTreads\obj\Debug\WorkTreads.csproj.CoreCompileInputs.cache
+C:\Users\Георгий\source\repos\WorkTreads\WorkTreads\obj\Debug\WorkTreads.exe
+C:\Users\Георгий\source\repos\WorkTreads\WorkTreads\obj\Debug\WorkTreads.pdb
